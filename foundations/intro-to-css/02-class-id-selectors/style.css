@@ -1,1 +1,26 @@
 /* Add CSS Styling */
+.one{
+    font-size: 25px;
+    background-color: rgb(253, 177, 200);
+}
+
+#two{
+    color: rgb(0, 85, 243);
+    font-size: 45px;
+}
+
+.three{
+    font-size: 35px;
+    background-color: rgb(253, 177, 200);
+}
+
+#four{
+    font-size: 30px;
+    font-weight: bold;
+    background-color: rgb(213, 255, 213);
+}
+
+.five{
+    font-size: 25px;
+    background-color: rgb(253, 177, 200);
+}
