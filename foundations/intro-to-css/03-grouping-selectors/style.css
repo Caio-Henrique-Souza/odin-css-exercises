@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+#click,
+#not-click{
+    font: sans-serif;
+    font-size: 25px;
+}
+
+#click{
+    color: white;
+    background-color: black;
+}
+
+#not-click{
+    color: black;
+    background-color: yellow;
+}
