@@ -1,15 +1,18 @@
 .flex-container{
-    text-align: center;
-    display: flex;
+   height: 260px;
+   padding: 16px;
+   background: plum;
+   border: 4px solid indigo;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 8px;
+
 }
 
 .flex-container div {
-    background: peachpuff;
-    border: 4px solid brown;
-    height: 100px;
-    width: 250px;
-    flex: 1 1 auto;
-}
-
-.flex-container .two{
+    width: 60px;
+    height: 60px;
+    border: 4px solid darkslateblue;
+    background: skyblue;
 }
